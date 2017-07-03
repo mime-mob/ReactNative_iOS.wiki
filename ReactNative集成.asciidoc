@@ -43,6 +43,7 @@ react-native init ReactDemo
 
 === 嵌入到现有原生应用
 同样需要搭建好上述开发环境。
+
 ===== package.json
 React Native的植入过程同时需要React和React Native两个node依赖包。我们把具体的依赖包记录在package.json文件中。如果项目根目录中没有这个文件，那就自己创建一个。(也可以将用命令行创建的react-native项目中的package.json文件改一下里面的项目名称然后拿过来直接用)。 +
 对于一个典型的React Native项目来说，一般package.json和index.ios.js等文件会放在项目的根目录下。而iOS相关的原生代码会放在一个名为ios/的子目录中,这里也同时放着你的Xcode项目文件（.xcodeproj）。
